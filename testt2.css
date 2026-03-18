@@ -1,0 +1,90 @@
+/* ── RESET & BASE ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a0f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Courier New', monospace;
+}
+
+/* ── CANVAS ── */
+canvas {
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  width: 480px;
+  height: 240px;
+  border: 3px solid #2a2a4e;
+}
+
+/* ── UI PANEL ── */
+#ui {
+  width: 480px;
+  background: #0d0d18;
+  border: 3px solid #2a2a4e;
+  border-top: none;
+  padding: 8px 10px;
+}
+
+/* ── STATS BAR ── */
+#stats {
+  display: flex;
+  gap: 12px;
+  font-size: 10px;
+  color: #8b949e;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+#stats b {
+  color: #e8c84a;
+}
+
+/* ── LOG MESSAGE ── */
+#log {
+  font-size: 9px;
+  color: #c8d8e8;
+  min-height: 32px;
+  margin-bottom: 6px;
+  line-height: 1.7;
+}
+
+#log.dmg  { color: #f85149; }
+#log.heal { color: #3fb950; }
+#log.win  { color: #e8c84a; }
+
+/* ── CHOICE BUTTONS ── */
+#btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.b {
+  background: #0d0d18;
+  border: 2px solid #2a2a4e;
+  color: #c8d8e8;
+  font-family: 'Courier New', monospace;
+  font-size: 8px;
+  padding: 6px 8px;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.1s, color 0.1s;
+}
+
+.b:hover {
+  border-color: #e8c84a;
+  color: #e8c84a;
+}
+
+.b:active {
+  transform: scale(0.97);
+}
